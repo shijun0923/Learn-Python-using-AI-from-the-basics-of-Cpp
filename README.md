@@ -1,4 +1,4 @@
-# Learn-Python-using-AI-from-the-basics-of-Cpp 🐍
+# Learn-Python-using-AI-from-the-basics-of-Cpp 
 
 A comprehensive collection of Python projects and exercises, documenting my transition from C++ to Python. This repository focuses on Pythonic paradigms, Object-Oriented Programming (OOP), and algorithm implementation, guided and refined by AI code reviews.
 
